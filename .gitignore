@@ -1,0 +1,23 @@
+# Dependency directories
+node_modules/
+
+# Compiled output
+dist/
+
+# Private environment configurations (DB passwords, secrets)
+.env
+.env*.local
+
+# Logging folders
+logs/
+*.log
+
+# Editor configurations
+.vscode/
+.idea/
+.DS_Store
+
+# Temporary files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
